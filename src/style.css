@@ -1,6 +1,6 @@
-@font-face{font-family:Jakarta;src:url(assets/PlusJakartaSans-Variable.ttf);font-weight:200 800;font-display:swap}
-@font-face{font-family:Libertine;src:url(assets/LinLibertine_R.otf);font-display:swap}
-@font-face{font-family:Libertine;src:url(assets/LinLibertine_RI.otf);font-style:italic;font-display:swap}
+@font-face{font-family:Jakarta;src:url(/assets/PlusJakartaSans-Variable.ttf);font-weight:200 800;font-display:swap}
+@font-face{font-family:Libertine;src:url(/assets/LinLibertine_R.otf);font-display:swap}
+@font-face{font-family:Libertine;src:url(/assets/LinLibertine_RI.otf);font-style:italic;font-display:swap}
 :root{--paper:#fffcf4;--ink:#182f26;--green:#0e593e;--muted:#49564d;--line:#20392730}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -37,7 +37,7 @@ h1 span svg{position:absolute;bottom:-.092em;left:0;width:100%;height:.16em;colo
 .actions{gap:clamp(24px,2.2vw,40px);font-size:clamp(15px,1.12vw,18px)}
 .play svg{width:27px;height:27px}
 .play:hover{color:var(--green);transform:translateY(-2px)}
-.scene{position:absolute;inset:auto 0 0;height:89%;z-index:-1;background:url(assets/courtyard.webp) no-repeat center bottom/100% 100%;mask-image:linear-gradient(transparent,#000 9%)}
+.scene{position:absolute;inset:auto 0 0;height:89%;z-index:-1;background:url(/assets/courtyard.webp) no-repeat center bottom/100% 100%;mask-image:linear-gradient(transparent,#000 9%)}
 .scene:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff7e7c9 0%,#fff7e798 34%,transparent 59%);mask-image:linear-gradient(#000 70%,transparent 86%)}
 .toast{position:absolute;left:68%;top:44%;background:#fffef9;box-shadow:0 6px 24px #35200a29,0 2px 4px #35200a10;padding:.85em 1em;gap:.8em;border-radius:1em;font-size:clamp(13px,1.1vw,19px);line-height:1.45;animation:arrive .7s .3s both}
 .toast small{display:block;color:var(--muted);margin-top:2px}
@@ -48,7 +48,7 @@ i svg{width:1.55em;height:1.55em}
 h2{font-size:clamp(54px,5.2vw,86px)}
 .roles{text-align:center}
 .people{display:grid;grid-template-columns:repeat(3,1fr);gap:6%;margin-top:56px}
-.portrait{background:url(assets/neighbours.webp) no-repeat left/300% auto;aspect-ratio:1;width:min(90%,300px);margin:auto;mix-blend-mode:multiply;transition:transform .45s}
+.portrait{background:url(/assets/neighbours.webp) no-repeat left/300% auto;aspect-ratio:1;width:min(90%,300px);margin:auto;mix-blend-mode:multiply;transition:transform .45s}
 .guard{background-position:center}
 .admin{background-position:right}
 article:hover .portrait{transform:translateY(-5px)}
